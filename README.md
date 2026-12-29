@@ -45,7 +45,7 @@ Website and manual: **[cutstock.app](https://cutstock.app/en/)** · [Manual](htt
 - **PDF Export** -- compact multi-page layout: parts list with quantities, identical cutting patterns combined, material requirements with piece codes, storage location and material image
 - **Statistics** -- detailed waste analysis per stock piece and totals
 - **Backup/Restore** -- full database + settings as ZIP; before every update, CutStock automatically creates a backup copy
-- **Update notice** -- once a day CutStock asks `version.worldgate.de` whether a new version exists and then shows a button at the top with step-by-step instructions (Synology, Unraid, Docker Compose, or desktop app download). Only the app name, the installed version and the kind of installation (Docker, macOS, Windows) are sent -- no identifier, no projects, no names; the service keeps daily totals only, no IP addresses. Switch it off under *Settings → About*, or for good with `VERSIONSPRUEFUNG=0`
+- **Update notice** -- once a day CutStock asks `version.worldgate.de` whether a new version exists and then shows a button at the top with step-by-step instructions (Synology, Unraid, Docker Compose, or desktop app download). Only the app name, the installed version and the kind of installation (Docker, macOS, Windows) are sent -- no projects, no names; with a free license also an encrypted identifier made of license and installation number; the service keeps daily totals only, no IP addresses. Switch it off under *Settings → About*, or for good with `VERSIONSPRUEFUNG=0`
 - **Multi-language** -- English, Deutsch, Francais, Italiano
 - **SAP Horizon Design** -- identical Fiori look in desktop and web, light and dark theme
 - **Keyboard Shortcuts** -- fully keyboard-driven workflow, remappable in the web app
@@ -219,9 +219,9 @@ and Docker is the same web UI. One codebase, identical look everywhere.
 
 ## License
 
-**[PolyForm Noncommercial 1.0.0](LICENSE)** -- free for any noncommercial use: private use, hobby projects, schools, non-profits, and public institutions. You may use and share CutStock for these purposes.
+**[CutStock License 1.0](LICENSE)** -- every installation runs for 30 days without a license. After that CutStock stays **free of charge for private use, nonprofit organizations, schools, and public bodies**, without time limit and with all updates. All you need is a free license key: enter your name, email address, and country at [cutstock.app/en/private-license](https://cutstock.app/en/private-license/) and confirm your email address.
 
-**Commercial use:** If you would like to use CutStock in your business -- for example in a joinery, cabinet shop, or any other commercial workshop -- a separate commercial license is available. Please request a license on [cutstock.app](https://cutstock.app/en/#download).
+**Commercial use:** If you would like to use CutStock in your business -- for example in a joinery, cabinet shop, or any other commercial workshop -- a separate commercial license is available. Buy a license on [cutstock.app](https://cutstock.app/en/#download).
 
 This repository contains the project page, releases, and issue tracker -- the source code is not published. Versions up to and including 2026.10.46 were released under CC BY-NC-SA 4.0.
 

@@ -18,9 +18,9 @@ code of CutStock is not published, so there is nothing to send pull requests
 against. If you've found a problem, please describe it in an issue -- the fix
 will be made in the main codebase and shipped with the next release.
 
-## Commercial licensing
+## Licensing
 
-CutStock is free for noncommercial use. Using it in a business requires a
-commercial license -- please request one on
-[cutstock.app](https://cutstock.app/en/#download) instead of opening an issue
-or discussion.
+CutStock is free for private use, nonprofit organizations, schools, and public
+bodies; after 30 days it needs a [free license key](https://cutstock.app/en/private-license/).
+Using it in a business requires a commercial license, available on
+[cutstock.app](https://cutstock.app/en/#download).

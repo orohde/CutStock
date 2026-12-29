@@ -45,7 +45,7 @@ Webseite und Handbuch: **[cutstock.app](https://cutstock.app/)** · [Handbuch](h
 - **PDF-Export** -- kompaktes mehrseitiges Layout: Teileliste mit Anzahl, gleiche Schnittmuster zusammengefasst, Materialbedarf mit Stueck-Codes, Lagerort und Materialbild
 - **Statistik** -- detaillierte Verschnittanalyse pro Lagerstueck und Gesamtwerte
 - **Backup/Restore** -- komplette Datenbank + Einstellungen als ZIP; vor jedem Update legt CutStock automatisch eine Sicherung an
-- **Update-Hinweis** -- CutStock fragt einmal am Tag bei `version.worldgate.de`, ob es eine neue Version gibt, und zeigt dann oben einen Knopf mit Schritt-fuer-Schritt-Anleitung (Synology, Unraid, Docker Compose bzw. Download der Desktop-App). Uebertragen werden nur App-Name, installierte Version und Installationsart (Docker, macOS, Windows) -- keine Kennung, keine Projekte, keine Namen; gespeichert werden dort nur Tagessummen, keine IP-Adressen. Abschalten unter *Einstellungen → Ueber & Lizenz* oder dauerhaft mit `VERSIONSPRUEFUNG=0`
+- **Update-Hinweis** -- CutStock fragt einmal am Tag bei `version.worldgate.de`, ob es eine neue Version gibt, und zeigt dann oben einen Knopf mit Schritt-fuer-Schritt-Anleitung (Synology, Unraid, Docker Compose bzw. Download der Desktop-App). Uebertragen werden nur App-Name, installierte Version und Installationsart (Docker, macOS, Windows) -- keine Projekte, keine Namen; mit einer kostenlosen Lizenz zusaetzlich eine verschluesselte Kennung aus Lizenz- und Installationsnummer; gespeichert werden dort nur Tagessummen, keine IP-Adressen. Abschalten unter *Einstellungen → Ueber & Lizenz* oder dauerhaft mit `VERSIONSPRUEFUNG=0`
 - **Mehrsprachig** -- Deutsch, English, Francais, Italiano
 - **SAP Horizon Design** -- identischer Fiori-Look in Desktop und Web, helles und dunkles Farbschema
 - **Tastenkuerzel** -- komplett per Tastatur bedienbar, in der Web-App frei belegbar
@@ -221,9 +221,9 @@ sieht, ist dieselbe Web-UI. Eine Codebasis, ueberall identisch.
 
 ## Lizenz
 
-**[PolyForm Noncommercial 1.0.0](LICENSE)** -- frei fuer jede nicht-kommerzielle Nutzung: privat, als Hobby, in Schulen, gemeinnuetzigen Vereinen und oeffentlichen Einrichtungen. Fuer diese Zwecke darf CutStock genutzt und weitergegeben werden.
+**[CutStock License 1.0](LICENSE)** -- jede Installation laeuft 30 Tage ohne Lizenz. Danach bleibt CutStock **fuer private Nutzung, gemeinnuetzige Organisationen, Schulen und Behoerden kostenlos**, unbegrenzt und mit allen Updates. Noetig ist nur ein kostenloser Lizenzschluessel: auf [cutstock.app/privatlizenz](https://cutstock.app/privatlizenz/) Name, E-Mail-Adresse und Land angeben und die Adresse bestaetigen.
 
-**Kommerzielle Nutzung:** Wer CutStock im Betrieb einsetzen moechte -- etwa in einer Schreinerei, Tischlerei oder einem anderen Gewerbe -- kann eine separate kommerzielle Lizenz erwerben. Anfragen bitte ueber [cutstock.app](https://cutstock.app/#download).
+**Kommerzielle Nutzung:** Wer CutStock im Betrieb einsetzen moechte -- etwa in einer Schreinerei, Tischlerei oder einem anderen Gewerbe -- kann eine separate kommerzielle Lizenz kaufen: [cutstock.app](https://cutstock.app/#download).
 
 Dieses Repository enthaelt Projektseite, Releases und Fehlermeldungen -- der Quellcode wird nicht veroeffentlicht. Versionen bis einschliesslich 2026.10.46 wurden unter CC BY-NC-SA 4.0 veroeffentlicht.
 
